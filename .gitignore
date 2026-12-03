@@ -14,6 +14,3 @@ venv/
 
 # Trained models
 models/
-
-#chatgpt chat
-gpt chat/
